@@ -8,8 +8,8 @@ Capture (file import), decode, filter, and replay ISM avionics bus frames for
 bring-up and co-check. Soft owns the analyzer app and sample fixtures. Protocol
 source of truth stays in ISM:
 
-- [avionics-bus.yaml](https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/interfaces/avionics-bus.yaml)
-- [sms-interface.yaml](https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/interfaces/sms-interface.yaml)
+- `fighter-jet/interfaces/avionics-bus.yaml`
+- `fighter-jet/interfaces/sms-interface.yaml`
 
 ## Architecture
 

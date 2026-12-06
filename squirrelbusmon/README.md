@@ -1,6 +1,6 @@
 # SquirrelBusMon
 
-**Status: Scaffolded** (S10.4 / [ISM #83](https://github.com/squirelworks/international-squirrel-machines/issues/83))
+**Status: Scaffolded** (S10.4 / ISM #83)
 
 Soft-side **avionics data-bus analyzer** for International Squirrel Machines
 fighter traffic: import a sample capture, decode against an ICD catalog
@@ -9,8 +9,8 @@ for Flight Lab or HIL.
 
 Protocol SoT is ISM — Soft holds sample fixtures only:
 
-- [avionics-bus.yaml](https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/interfaces/avionics-bus.yaml)
-- [sms-interface.yaml](https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/interfaces/sms-interface.yaml)
+- `fighter-jet/interfaces/avionics-bus.yaml`
+- `fighter-jet/interfaces/sms-interface.yaml`
 
 Weapons boundary: SMS/stores topics are **opaque** (topic name + safe display
 fields). No weapon-protocol payload decoding.
