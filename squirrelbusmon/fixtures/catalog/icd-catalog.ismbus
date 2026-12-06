@@ -1,7 +1,7 @@
 ISM-BUS-ICD 1
 aircraft: ISM-FJ-1
 revision: A
-source: https://github.com/squirelworks/international-squirrel-machines/blob/main/fighter-jet/interfaces/avionics-bus.yaml
+source: fighter-jet/interfaces/avionics-bus.yaml
 # Soft-held sample catalog mirroring ISM topic names. Protocol SoT stays in ISM.
 # opaque=1 → SMS/stores: topic + safe display fields only (weapons boundary).
 
