@@ -26,8 +26,7 @@ static void usage(FILE *f) {
         "  demo                         decode + filter + replay against fixtures\n"
         "\n"
         "Soft sample captures + ICD catalog fixtures only. Protocol SoT:\n"
-        "  international-squirrel-machines\n"
-        "    /blob/main/fighter-jet/interfaces/avionics-bus.yaml\n"
+        "  fighter-jet/interfaces/avionics-bus.yaml (ISM)\n"
         "SMS/stores topics are opaque display fields (no weapon-protocol decode).\n"
         "Replay hook: docs/replay-hook.md (Flight Lab / HIL ingest).\n",
         f);
